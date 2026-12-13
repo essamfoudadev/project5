@@ -25,11 +25,6 @@ Open http://localhost:8000. It needs a network connection for the two CDNs.
 
 - A marketing page only: no backend, no routing, no second page.
 - The contact form submits nowhere and every social link is `#`.
-- The statistics and the four scientists are placeholder content.
-
-## Note on the files
-
-`css/stley.css` and `img/` are a copy of the Electro-Tech store assets and nothing on this page uses them: `index.html` loads only the Tailwind CDN and its own inline style block. They can be deleted.
 
 ## Next
 
